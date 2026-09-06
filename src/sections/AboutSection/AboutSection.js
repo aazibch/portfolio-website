@@ -26,10 +26,10 @@ const AboutSection = () => {
             >
               With years of experience and a passion for tinkering, I've
               acquired a deep level understanding of various different
-              frameworks, tools, and languages. Strong communication skills,
-              attention to design, and an emphasis on scalable, efficient code
-              allow me to deliver solutions that not only satisfy my clients but
-              also exceed their expectations.
+              frameworks, tools, and programming languages. Strong communication
+              skills, attention to design, and an emphasis on scalable,
+              efficient code allow me to deliver solutions that not only satisfy
+              my clients but also exceed their expectations.
             </Typography>
 
             <Typography
@@ -38,7 +38,7 @@ const AboutSection = () => {
               fontSize="1.25rem"
               mb={4}
             >
-              A long-time Linux user, I'm enthusiastic about open-source,
+              Being a long-time Linux user, I'm enthusiastic about open-source,
               community-driven software. In my spare time, I like to compose
               poetry and ponder age-old philosophical conundrums.
             </Typography>
