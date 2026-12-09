@@ -120,6 +120,7 @@ const ContactForm = () => {
         label="Message"
         multiline
         rows={10}
+        autoComplete="off"
         value={formik.values.message}
         onChange={formik.handleChange}
         error={formik.touched.message && Boolean(formik.errors.message)}
