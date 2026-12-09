@@ -1,11 +1,6 @@
-// Cloudflare Pages Function: POST /api/contact
-// Receives the portfolio contact form, validates it, and sends it via Resend.
-
 import { Resend } from 'resend';
 
-export async function onRequestPost(context) {
-    const { request, env } = context;
-
+export async function handleContact(request, env) {
     if (!request.headers.get('content-type')?.includes('application/json')) {
         return json({ error: 'Invalid content type' }, 400);
     }
