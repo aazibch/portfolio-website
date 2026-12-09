@@ -1,0 +1,5 @@
+# Local secrets for `wrangler pages dev` (Cloudflare Pages Functions).
+# Copy this file to `.dev.vars` and fill in real values. `.dev.vars` is gitignored.
+RESEND_API_KEY=re_your_resend_api_key
+TO_EMAIL=aazibch47@gmail.com
+FROM_EMAIL=no-reply@mail.aazibch.com
