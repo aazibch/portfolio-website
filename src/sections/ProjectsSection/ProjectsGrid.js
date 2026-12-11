@@ -34,7 +34,7 @@ const projects = [
     tech: ['Next', 'MongoDB', 'Auth.js'],
     image: GreenEatsScreen,
     links: {
-      demo: 'https://greeneats-app.netlify.app/',
+      demo: 'https://greeneats-demo.vercel.app/',
       repo: 'https://github.com/aazibch/greeneats'
     }
   },
