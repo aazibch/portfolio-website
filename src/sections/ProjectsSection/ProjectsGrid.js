@@ -25,7 +25,7 @@ const projects = [
     tech: ['Next', 'MongoDB', 'NextAuth'],
     image: TheGhazalProjectScreen,
     links: {
-      demo: 'https://theghazalproject.netlify.app/',
+      demo: 'https://theghazalproject.vercel.app/',
       repo: 'https://github.com/aazibch/theghazalproject'
     }
   },
@@ -61,7 +61,7 @@ const projects = [
     tech: ['Next'],
     image: CummingsBreitenbergScreen,
     links: {
-      demo: 'https://cbllc.netlify.app/'
+      demo: 'https://cbllc.vercel.app/'
     }
   },
   {
@@ -78,7 +78,7 @@ const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'Webpack'],
     image: YumYumScreen,
     links: {
-      demo: 'https://yumyum-production.netlify.app/',
+      demo: 'https://yumyum-app.vercel.app/',
       repo: 'https://github.com/aazibch/yumyum/'
     }
   },
