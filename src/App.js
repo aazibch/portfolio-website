@@ -3,6 +3,7 @@ import { Box } from '@mui/system';
 import { useEffect, useState } from 'react';
 import './App.css';
 import Layout from './components/Layout/Layout';
+import NotFound from './components/NotFound/NotFound';
 import Sections from './components/Sections/Sections';
 import getThemeConfig from './theme';
 
@@ -32,6 +33,7 @@ function App() {
   }, [themeMode, firstRun]);
 
   const siteTheme = createTheme(getThemeConfig(themeMode));
+  const isNotFound = window.location.pathname !== '/';
 
   const handleThemeMode = () => {
     setThemeMode((prevThemeMode) => {
@@ -49,7 +51,7 @@ function App() {
     <ThemeProvider theme={siteTheme}>
       <Box bgcolor="background.default">
         <Layout handleThemeMode={handleThemeMode} themeMode={themeMode}>
-          <Sections />
+          {isNotFound ? <NotFound /> : <Sections />}
         </Layout>
       </Box>
     </ThemeProvider>
