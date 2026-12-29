@@ -17,15 +17,15 @@ import { useState } from 'react';
 const navLinks = [
   {
     title: 'About',
-    anchor: '#about'
+    anchor: '/#about'
   },
   {
     title: 'Projects',
-    anchor: '#projects'
+    anchor: '/#projects'
   },
   {
     title: 'Contact',
-    anchor: '#contact'
+    anchor: '/#contact'
   },
   {
     title: 'Blog',
@@ -62,7 +62,7 @@ const Header = (props) => {
           <Typography
             variant="h5"
             component="a"
-            href="#hero"
+            href="/#hero"
             sx={{
               textDecoration: 'none',
               color: 'inherit',
@@ -125,7 +125,7 @@ const Header = (props) => {
           <Typography
             variant="h5"
             component="a"
-            href="#hero"
+            href="/#hero"
             sx={{
               textDecoration: 'none',
               color: 'inherit',

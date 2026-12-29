@@ -15,6 +15,10 @@ export default {
             return handleContact(request, env);
         }
 
-        return new Response('Not Found', { status: 404 });
+        if (url.pathname.startsWith('/api/')) {
+            return new Response('Not Found', { status: 404 });
+        }
+
+        return env.ASSETS.fetch(request);
     }
 };
